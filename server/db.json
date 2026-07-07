@@ -1,0 +1,312 @@
+{
+  "leads": [
+    {
+      "id": "1",
+      "name": "Arjun Mehta",
+      "mobile": "9876543210",
+      "email": "arjun.mehta@example.com",
+      "status": "New",
+      "assignedEmployee": "Alice Smith",
+      "createdDate": "2026-07-01",
+      "address": "Flat 402, Sunset Heights, Mumbai",
+      "courseInterested": "Full Stack Web Development",
+      "leadSource": "Google Search",
+      "notes": [
+        {
+          "id": "101",
+          "text": "Lead generated via landing page. Interested in web development.",
+          "createdBy": "System Admin",
+          "createdDate": "2026-07-01T10:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Priya Sharma",
+      "mobile": "9812345678",
+      "email": "priya.sharma@example.com",
+      "status": "Contacted",
+      "assignedEmployee": "Bob Johnson",
+      "createdDate": "2026-06-28",
+      "address": "Sector 15, Vashi, Navi Mumbai",
+      "courseInterested": "Data Science & AI",
+      "leadSource": "LinkedIn Ads",
+      "notes": [
+        {
+          "id": "201",
+          "text": "Called lead. Spoke about syllabus and pricing. Requested some time to think.",
+          "createdBy": "Bob Johnson",
+          "createdDate": "2026-06-29T11:30:00Z"
+        },
+        {
+          "id": "202",
+          "text": "Followed up via WhatsApp. Sent curriculum PDF.",
+          "createdBy": "Bob Johnson",
+          "createdDate": "2026-07-02T14:15:00Z"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Vikram Singh",
+      "mobile": "9988776655",
+      "email": "vikram.singh@example.com",
+      "status": "Qualified",
+      "assignedEmployee": "Carol Williams",
+      "createdDate": "2026-06-25",
+      "address": "45/A, Park Street, Kolkata",
+      "courseInterested": "UI/UX Design",
+      "leadSource": "Referral",
+      "notes": [
+        {
+          "id": "301",
+          "text": "Referred by current student Rohit. Very enthusiastic about shifting career from graphic design.",
+          "createdBy": "Carol Williams",
+          "createdDate": "2026-06-25T16:00:00Z"
+        },
+        {
+          "id": "302",
+          "text": "Cleared technical screening. Sent enrollment contract.",
+          "createdBy": "Carol Williams",
+          "createdDate": "2026-06-27T09:45:00Z"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Neha Patel",
+      "mobile": "9765432109",
+      "email": "neha.patel@example.com",
+      "status": "Lost",
+      "assignedEmployee": "Alice Smith",
+      "createdDate": "2026-06-20",
+      "address": "C-201, Shanti Niketan, Ahmedabad",
+      "courseInterested": "Cloud Computing (AWS)",
+      "leadSource": "Facebook Ads",
+      "notes": [
+        {
+          "id": "401",
+          "text": "Initial call made. Lead sounds interested, but budget is too low.",
+          "createdBy": "Alice Smith",
+          "createdDate": "2026-06-20T12:00:00Z"
+        },
+        {
+          "id": "402",
+          "text": "Called back today. She opted for a cheaper local program. Marked as Lost.",
+          "createdBy": "Alice Smith",
+          "createdDate": "2026-06-24T15:30:00Z"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Ananya Iyer",
+      "mobile": "9654321098",
+      "email": "ananya.iyer@example.com",
+      "status": "New",
+      "assignedEmployee": "Carol Williams",
+      "createdDate": "2026-07-02",
+      "address": "12, 4th Cross, Malleshwaram, Bengaluru",
+      "courseInterested": "Data Science & AI",
+      "leadSource": "Google Search",
+      "notes": []
+    },
+    {
+      "id": "6",
+      "name": "Rahul Verma",
+      "mobile": "9543210987",
+      "email": "rahul.verma@example.com",
+      "status": "Contacted",
+      "assignedEmployee": "Bob Johnson",
+      "createdDate": "2026-06-30",
+      "address": "H.No 112, Gachibowli, Hyderabad",
+      "courseInterested": "Full Stack Web Development",
+      "leadSource": "YouTube Channel",
+      "notes": [
+        {
+          "id": "601",
+          "text": "Discussed details. Enquired about weekend batches.",
+          "createdBy": "Bob Johnson",
+          "createdDate": "2026-06-30T10:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "name": "Karan Malhotra",
+      "mobile": "9432109876",
+      "email": "karan.m@example.com",
+      "status": "Qualified",
+      "assignedEmployee": "Alice Smith",
+      "createdDate": "2026-06-29",
+      "address": "A-8, Safdarjung Enclave, New Delhi",
+      "courseInterested": "Product Management",
+      "leadSource": "LinkedIn Ads",
+      "notes": [
+        {
+          "id": "701",
+          "text": "Corporate sponsorship potential. Lead has 5+ years experience.",
+          "createdBy": "Alice Smith",
+          "createdDate": "2026-06-29T11:00:00Z"
+        },
+        {
+          "id": "702",
+          "text": "Approved invoice by manager. Preparing batch details.",
+          "createdBy": "Alice Smith",
+          "createdDate": "2026-07-03T16:45:00Z"
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "name": "Siddharth Rao",
+      "mobile": "9321098765",
+      "email": "sid.rao@example.com",
+      "status": "New",
+      "assignedEmployee": "Bob Johnson",
+      "createdDate": "2026-07-04",
+      "address": "Flat 304, Green Meadows, Pune",
+      "courseInterested": "UI/UX Design",
+      "leadSource": "Organic Search",
+      "notes": []
+    },
+    {
+      "id": "9",
+      "name": "Meera Nair",
+      "mobile": "9210987654",
+      "email": "meera.nair@example.com",
+      "status": "Contacted",
+      "assignedEmployee": "Carol Williams",
+      "createdDate": "2026-07-03",
+      "address": "44, Rose Villa, Kakkanad, Kochi",
+      "courseInterested": "Cloud Computing (AWS)",
+      "leadSource": "Referral",
+      "notes": [
+        {
+          "id": "901",
+          "text": "Left a voicemail. Will call back tomorrow morning.",
+          "createdBy": "Carol Williams",
+          "createdDate": "2026-07-03T17:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "name": "Aditya Joshi",
+      "mobile": "9109876543",
+      "email": "aditya.joshi@example.com",
+      "status": "Lost",
+      "assignedEmployee": "Alice Smith",
+      "createdDate": "2026-06-15",
+      "address": "33, Model Town, Jalandhar",
+      "courseInterested": "Product Management",
+      "leadSource": "Google Search",
+      "notes": [
+        {
+          "id": "1001",
+          "text": "Called twice, no response. Sent mail.",
+          "createdBy": "Alice Smith",
+          "createdDate": "2026-06-16T09:00:00Z"
+        },
+        {
+          "id": "1002",
+          "text": "Lead replied: 'No longer looking for programs.' Closing lead.",
+          "createdBy": "Alice Smith",
+          "createdDate": "2026-06-18T14:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "name": "Rohan Deshmukh",
+      "mobile": "9098765432",
+      "email": "rohan.d@example.com",
+      "status": "New",
+      "assignedEmployee": "Carol Williams",
+      "createdDate": "2026-07-05",
+      "address": "H-702, Skyline Towers, Thane",
+      "courseInterested": "Full Stack Web Development",
+      "leadSource": "Direct Traffic",
+      "notes": []
+    },
+    {
+      "id": "12",
+      "name": "Divya Gupta",
+      "mobile": "9887654321",
+      "email": "divya.gupta@example.com",
+      "status": "Contacted",
+      "assignedEmployee": "Bob Johnson",
+      "createdDate": "2026-07-02",
+      "address": "B-303, Tulip Residency, Noida",
+      "courseInterested": "Data Science & AI",
+      "leadSource": "Facebook Ads",
+      "notes": [
+        {
+          "id": "1201",
+          "text": "Completed counseling session. Requested brochure.",
+          "createdBy": "Bob Johnson",
+          "createdDate": "2026-07-02T16:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "name": "Abhishek Sen",
+      "mobile": "9776543210",
+      "email": "abhishek.sen@example.com",
+      "status": "Qualified",
+      "assignedEmployee": "Alice Smith",
+      "createdDate": "2026-06-27",
+      "address": "Flat 5C, Crystal Court, Salt Lake, Kolkata",
+      "courseInterested": "Full Stack Web Development",
+      "leadSource": "Organic Search",
+      "notes": [
+        {
+          "id": "1301",
+          "text": "Very active participant in code demo. Clear technical background.",
+          "createdBy": "Alice Smith",
+          "createdDate": "2026-06-27T15:00:00Z"
+        },
+        {
+          "id": "1302",
+          "text": "Signed up. Awaiting payment receipt confirmation.",
+          "createdBy": "Alice Smith",
+          "createdDate": "2026-06-30T11:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "name": "Sneha Roy",
+      "mobile": "9665432109",
+      "email": "sneha.roy@example.com",
+      "status": "New",
+      "assignedEmployee": "Carol Williams",
+      "createdDate": "2026-07-05",
+      "address": "Sector-4, Rourkela, Odisha",
+      "courseInterested": "UI/UX Design",
+      "leadSource": "YouTube Channel",
+      "notes": []
+    },
+    {
+      "id": "15",
+      "name": "Manish Pandey",
+      "mobile": "9554321098",
+      "email": "manish.p@example.com",
+      "status": "Contacted",
+      "assignedEmployee": "Bob Johnson",
+      "createdDate": "2026-07-01",
+      "address": "52, Anand Nagar, Gwalior",
+      "courseInterested": "Cloud Computing (AWS)",
+      "leadSource": "Google Search",
+      "notes": [
+        {
+          "id": "1501",
+          "text": "Lead wants dynamic IP access. Clarified our remote labs structure.",
+          "createdBy": "Bob Johnson",
+          "createdDate": "2026-07-02T10:00:00Z"
+        }
+      ]
+    }
+  ]
+}

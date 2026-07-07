@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
@@ -30,3 +31,7 @@ If you are developing a production application, we recommend enabling type-aware
 ```
 
 See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+=======
+# lead-management-system
+ERP Lead Management System is a web-based application that streamlines lead capture, assignment, follow-ups, and conversion. It features role-based access, real-time dashboards, lead tracking, customer interaction history, and analytics to improve sales productivity, collaboration, and decision-making.
+>>>>>>> 8286d9de8de38a5b8dc6ea122a01de0290e59832
